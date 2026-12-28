@@ -1,5 +1,7 @@
 # YARA Rule Scanner
 
+[![Tests](https://github.com/Dn2z/yara-scanner/actions/workflows/tests.yml/badge.svg)](https://github.com/Dn2z/yara-scanner/actions/workflows/tests.yml)
+
 A command-line tool that scans files and folders with [YARA](https://virustotal.github.io/yara/)
 rules and reports which rules matched, what they mean, and exactly which
 strings matched and where. Ships with five starter rules and a test suite.
